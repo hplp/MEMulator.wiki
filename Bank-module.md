@@ -1,4 +1,3 @@
-# Bank module
 This design unit is implemented in Bank.sv
 
 This Bank module models the basics in terms of structure and data storage of a memory Bank.
